@@ -2,6 +2,8 @@ This project provides secure user authentication using JWT (JSON Web Token).
 It allows users to register, log in, and then access protected APIs only when they provide a valid token.
 This makes your backend secure in real-world applications like dashboards, banking apps, ERP systems, mobile apps, etc.
 
+**Register → Login → Get Token → Use Token to access secure APIs**
+
 🔐 Workflow Summary (Easy to Understand)
 1. User Registration
 User sends username & password to /auth/register
