@@ -26,3 +26,11 @@ Authorization: Bearer <token>
 Server validates token
 If token is valid → access granted
 If token missing/invalid → access denied (401 Unauthorized)
+
+//Full Internal Flow
+REGISTER → Save user in DB (with encrypted password)
+LOGIN → Verify user → Generate token → Return token to client
+REQUEST PROTECTED API → Must send token
+FILTER → Validate token → Load user → Allow request
+NO TOKEN → Access Denied!
+
